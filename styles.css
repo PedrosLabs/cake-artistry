@@ -298,6 +298,7 @@ body {
 /* Nudge the square-crop window up for photos whose topper would
    otherwise be cut off by a centred crop */
 .gallery-item img.crop-high { object-position: center 30%; }
+.gallery-item img.crop-low { object-position: center 70%; }
 
 .gallery-item figcaption {
   padding: 0.8rem 1rem;
