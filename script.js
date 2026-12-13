@@ -35,12 +35,15 @@ let lastFocused = null;
 
 document.querySelectorAll('.gallery-item').forEach((item) => {
   const open = () => {
-    const media = item.querySelector('img, .ph');
+    const thumb = item.querySelector('img');
     const caption = item.querySelector('figcaption');
     lightboxContent.innerHTML = '';
 
-    const shown = media.cloneNode(true);
-    shown.loading = 'eager';
+    // A brand new image, not a copy of the thumbnail: Safari can leave a copied
+    // loading="lazy" image blank, showing only the caption
+    const shown = new Image();
+    shown.alt = thumb.alt;
+    shown.src = thumb.currentSrc || thumb.src;
     lightboxContent.appendChild(shown);
 
     if (caption) {
