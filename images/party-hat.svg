@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- cone, tilted to the left as if popped onto the wreath -->
+  <g transform="rotate(-28 100 120)">
+    <clipPath id="cone"><path d="M100 42 L144 156 Q100 176 56 156 Z"/></clipPath>
+    <path d="M100 42 L144 156 Q100 176 56 156 Z" fill="#C29A3B"/>
+    <g clip-path="url(#cone)">
+      <path d="M40 112 L160 74 L160 92 L40 130 Z" fill="#FBF4E2"/>
+      <path d="M40 158 L160 120 L160 138 L40 176 Z" fill="#FBF4E2"/>
+      <g fill="#E29578">
+        <circle cx="96" cy="78" r="6"/><circle cx="112" cy="106" r="6"/><circle cx="79" cy="138" r="6"/><circle cx="118" cy="162" r="6"/>
+      </g>
+      <path d="M100 42 L144 156 Q122 166 112 167 Z" fill="#6B4E10" opacity=".14"/>
+    </g>
+    <!-- scalloped trim -->
+    <g fill="#7D8B4A">
+      <circle cx="59" cy="157" r="7"/><circle cx="71" cy="162" r="7"/><circle cx="85" cy="165" r="7"/><circle cx="100" cy="166" r="7"/><circle cx="115" cy="165" r="7"/><circle cx="129" cy="162" r="7"/><circle cx="141" cy="157" r="7"/>
+    </g>
+    <!-- pom-pom -->
+    <g fill="#E29578">
+      <circle cx="100" cy="36" r="12"/><circle cx="89" cy="38" r="6"/><circle cx="111" cy="38" r="6"/><circle cx="92" cy="27" r="6"/><circle cx="108" cy="27" r="6"/><circle cx="100" cy="24" r="6"/><circle cx="100" cy="47" r="5"/>
+    </g>
+    <circle cx="96" cy="32" r="4" fill="#F3C0AB"/>
+  </g>
+  <!-- a little confetti -->
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M22 100 q8 -10 2 -18 q-6 -8 3 -16" stroke="#E29578"/>
+    <path d="M122 24 q10 6 16 -2 q6 -8 15 -2" stroke="#7D8B4A"/>
+    <path d="M160 72 q9 4 8 13 q-1 9 9 13" stroke="#C29A3B"/>
+  </g>
+  <g>
+    <circle cx="30" cy="140" r="4" fill="#C29A3B"/><circle cx="72" cy="30" r="4" fill="#C29A3B"/><circle cx="152" cy="46" r="4" fill="#E29578"/>
+    <rect x="18" y="52" width="8" height="8" rx="1.5" transform="rotate(30 22 56)" fill="#7D8B4A"/>
+    <rect x="166" y="124" width="8" height="8" rx="1.5" transform="rotate(20 170 128)" fill="#E29578"/>
+  </g>
+</svg>
