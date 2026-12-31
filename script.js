@@ -43,7 +43,8 @@ document.querySelectorAll('.gallery-item').forEach((item) => {
     // loading="lazy" image blank, showing only the caption
     const shown = new Image();
     shown.alt = thumb.alt;
-    shown.src = thumb.currentSrc || thumb.src;
+    // data-full: the whole photo, where the square tile uses its own picture
+    shown.src = thumb.dataset.full || thumb.currentSrc || thumb.src;
     lightboxContent.appendChild(shown);
 
     if (caption) {
